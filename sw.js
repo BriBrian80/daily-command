@@ -1,4 +1,4 @@
-const CACHE = "daily-command-v2";
+const CACHE = "daily-command-v3";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
@@ -8,10 +8,15 @@ self.addEventListener("install", (event) => {
         "./",
         "./index.html",
         "./manifest.webmanifest",
+        "./manifest.webmanifest?v=3",
         "./favicon-32.png",
+        "./favicon-32.png?v=3",
         "./apple-touch-icon.png",
+        "./apple-touch-icon.png?v=3",
         "./icon-192.png",
+        "./icon-192.png?v=3",
         "./icon-512.png",
+        "./icon-512.png?v=3",
         "./fonts/fonts.css",
         "./fonts/montserrat-latin.woff2",
         "./fonts/barlow-condensed-600.woff2",
