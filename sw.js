@@ -1,4 +1,4 @@
-const CACHE = "daily-command-v15";
+const CACHE = "daily-command-v16";
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
